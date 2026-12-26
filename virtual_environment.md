@@ -23,3 +23,6 @@ pip install -r requirements.txt
 
 Deactivate Virtual Environment:
 deactivate
+
+Traditional Way - Venv
+New Way - uv
