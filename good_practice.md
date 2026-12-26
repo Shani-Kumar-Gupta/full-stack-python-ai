@@ -1,0 +1,1 @@
+1) Always use Virtual Environment i.e. .venv - Independent and Isolated Environment
